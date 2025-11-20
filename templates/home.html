@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Anxiety Level Predictor</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #d8eefe, #f6f4ff);
+            font-family: "Poppins", sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+
+        .card {
+            border-radius: 18px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            animation: fadeIn 1s ease;
+        }
+
+        .btn-custom {
+            background: #4a6cf7;
+            color: white;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn-custom:hover {
+            background: #3a56c9;
+            transform: scale(1.03);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+
+<body>
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-7">
+
+            <div class="text-center mb-4">
+                <h1 class="fw-bold" style="color:#4a6cf7;">Anxiety Level Predictor 🌿</h1>
+                <p class="text-secondary">Fill out the information to get your anxiety level prediction.</p>
+            </div>
+
+            <div class="card p-4">
+                <form method="post">
+                    <div class="row g-3">
+
+                        <!-- Age -->
+                        <div class="col-md-6">
+                            <label class="form-label">Age</label>
+                            <input type="number" name="age" class="form-control" required>
+                        </div>
+
+                        <!-- Gender Dropdown -->
+                        <div class="col-md-6">
+                            <label class="form-label">Gender</label>
+                            <select name="gender" class="form-select" required>
+                                <option value="">Select</option>
+                                <option value="0">Female</option>
+                                <option value="1">Male</option>
+                                <option value="2">Other</option>
+                            </select>
+                        </div>
+
+                        <!-- Sleep Hours -->
+                        <div class="col-md-6">
+                            <label class="form-label">Sleeping Hours</label>
+                            <input type="number" step="any" name="sleep" class="form-control" required>
+                        </div>
+
+                        <!-- Physical Activity -->
+                        <div class="col-md-6">
+                            <label class="form-label">Physical Activity (hrs/week)</label>
+                            <input type="number" step="any" name="exercise" class="form-control" required>
+                        </div>
+
+                        <!-- Caffeine Intake -->
+                        <div class="col-md-6">
+                            <label class="form-label">Caffeine Intake (mg/day)(1-500)</label>
+                            <input type="number" name="coffee" class="form-control">
+                        </div>
+
+                        <!-- Alcohol -->
+                        <div class="col-md-6">
+                            <label class="form-label">Alcohol Consumption (drinks/week)(1-20)</label>
+                            <input type="number" name="alcohol" class="form-control">
+                        </div>
+
+                        <!-- Smoke Dropdown -->
+                        <div class="col-md-6">
+                            <label class="form-label">Smoking</label>
+                            <select name="smoke" class="form-select">
+                                <option value="">Select</option>
+                                <option value="0">No</option>
+                                <option value="1">Yes</option>
+                            </select>
+                        </div>
+
+                        <!-- Family History Dropdown -->
+                        <div class="col-md-6">
+                            <label class="form-label">Family History of Anxiety</label>
+                            <select name="history" class="form-select">
+                                <option value="">Select</option>
+                                <option value="0">No</option>
+                                <option value="1">Yes</option>
+                            </select>
+                        </div>
+
+                        <!-- Stress -->
+                        <div class="col-md-6">
+                            <label class="form-label">Stress Level (1-10)</label>
+                            <input type="number" name="stress" class="form-control">
+                        </div>
+
+                        <!-- Heart Rate -->
+                        <div class="col-md-6">
+                            <label class="form-label">Heart Rate (bpm)(1-120)</label>
+                            <input type="number" name="heart" class="form-control">
+                        </div>
+
+                        <!-- Breathing Rate -->
+                        <div class="col-md-6">
+                            <label class="form-label">Breathing Rate (breaths/min)(1-30)</label>
+                            <input type="number" name="breath" class="form-control">
+                        </div>
+
+                        <!-- Sweating Level Dropdown -->
+                        <div class="col-md-6">
+                            <label class="form-label">Sweating Level (1-5)</label>
+                            <select name="sweating" class="form-select">
+                                <option value="">Select</option>
+                                <option value="1">1 - Very Low</option>
+                                <option value="2">2 - Low</option>
+                                <option value="3">3 - Moderate</option>
+                                <option value="4">4 - High</option>
+                                <option value="5">5 - Very High</option>
+                            </select>
+                        </div>
+
+                        <!-- Dizziness Dropdown -->
+                        <div class="col-md-6">
+                            <label class="form-label">Dizziness</label>
+                            <select name="dizziness" class="form-select">
+                                <option value="">Select</option>
+                                <option value="0">No</option>
+                                <option value="1">Yes</option>
+                            </select>
+                        </div>
+
+                        <!-- Medication Dropdown -->
+                        <div class="col-md-6">
+                            <label class="form-label">Medication</label>
+                            <select name="medic" class="form-select">
+                                <option value="">Select</option>
+                                <option value="0">No</option>
+                                <option value="1">Yes</option>
+                            </select>
+                        </div>
+
+                        <!-- Therapy Sessions -->
+                        <div class="col-md-6">
+                            <label class="form-label">Therapy Sessions (per month)</label>
+                            <input type="number" name="therapy" class="form-control">
+                        </div>
+
+                        <!-- Recent Life Event Dropdown -->
+                        <div class="col-md-6">
+                            <label class="form-label">Recent Major Life Event</label>
+                            <select name="event" class="form-select">
+                                <option value="">Select</option>
+                                <option value="0">No</option>
+                                <option value="1">Yes</option>
+                            </select>
+                        </div>
+
+                        <!-- Diet Quality -->
+                        <div class="col-md-6">
+                            <label class="form-label">Diet Quality (1-10)</label>
+                            <input type="number" name="diet" class="form-control">
+                        </div>
+                    </div>
+
+                    <div class="mt-4 text-center">
+                        <button class="btn btn-custom px-4 py-2">Predict Anxiety Level</button>
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
